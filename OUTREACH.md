@@ -142,3 +142,15 @@ Script: `findings/repro/pygeodesy_toUtm8_strict_false.py`.
 - GeoTools GEOT-4834 (KNOWN, open since 2014): could add a +1 with the EPSG:4979→4978 repro; low value.
 - Spherical `eqc` in Boost/proj4rs/go-spatial: fixed at the origin (PROJ 9.8.0, #4656). Optional enhancement requests only.
 - PROJ LCC 2SP Belgium (9803): known FIXME in source; EPSG:31300 is a legacy CRS. Not drafted.
+
+## Log
+| Date | Item | Status |
+|---|---|---|
+| 2026-12-10 | B1 Boost.Geometry | filed https://github.com/boostorg/geometry/issues/1538 (disclosed) |
+| 2026-12-10 | B4 proj4js | filed https://github.com/proj4js/proj4js/issues/664 (disclosed) |
+| 2026-12-10 | B5 Proj4J | filed https://github.com/locationtech/proj4j/issues/148 (disclosed) |
+| 2026-12-10 | B6 ProjNet | filed https://github.com/NetTopologySuite/ProjNet4GeoAPI/issues/140 (disclosed) |
+| 2026-12-10 | B8 wroge/crs | filed https://github.com/wroge/crs/issues/2 (disclosed) |
+| 2026-12-10 | B9 PyGeodesy | filed https://github.com/mrJean1/PyGeodesy/issues/88 (disclosed) |
+| 2026-12-10 | B7 wroge/wgs84 | not posted: repository archived (read-only); successor covered by wroge/crs#2 |
+| 2026-12-10 | B2, B3 PROJ | not filed: PROJ AI tool policy bans agents acting without human approval; drafts above for a human |
