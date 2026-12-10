@@ -1,0 +1,8 @@
+{"op":"info"}
+{"op":"transform","src":{"epsg":"EPSG:4326","proj4":"+proj=longlat +datum=WGS84 +no_defs"},"dst":{"epsg":"EPSG:32631","proj4":"+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs"},"pts":[[3,51],[2.9,84]]}
+{"op":"transform","src":{"epsg":"EPSG:4326","proj4":"+proj=longlat +datum=WGS84 +no_defs"},"dst":{"epsg":"EPSG:3857","proj4":"+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs"},"pts":[[179.999,85]]}
+{"op":"transform","src":{"epsg":"EPSG:4326","proj4":"+proj=longlat +datum=WGS84 +no_defs"},"dst":{"epsg":"EPSG:3031","proj4":"+proj=stere +lat_0=-90 +lat_ts=-71 +lon_0=0 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"},"pts":[[0,-89.9]]}
+{"op":"transform","src":"EPSG:4326","dst":"+proj=utm +zone=31 +datum=WGS84","pts":[[3,51,100]]}
+{"op":"transform","src":{"epsg":"EPSG:99999"},"dst":{"epsg":"EPSG:4326"},"pts":[[1,2]]}
+not json
+{"op":"transform","src":{"wkt":"x"},"dst":{"wkt":"y"},"pts":[[1,2]]}

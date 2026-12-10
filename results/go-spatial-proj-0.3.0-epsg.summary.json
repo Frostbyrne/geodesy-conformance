@@ -1,0 +1,114 @@
+{
+ "impl": "go-spatial-proj-0.3.0-epsg",
+ "info": {
+  "config": "prefer=epsg",
+  "impl": "github.com/go-spatial/proj v0.3.0",
+  "lineage": "proj4-port",
+  "proj_version": null
+ },
+ "lineage": "proj4-port",
+ "seconds": 0.0,
+ "n": 5232,
+ "status": {
+  "REJECT": 4262,
+  "NOT_APPLICABLE": 421,
+  "PASS": 17,
+  "OUT_OF_TOLERANCE": 92,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "NOT_APPLICABLE": 19
+  },
+  "Cassini": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 20
+  },
+  "EqC": {
+   "OUT_OF_TOLERANCE": 92,
+   "PASS": 10,
+   "NOT_APPLICABLE": 34
+  },
+  "Geocentric": {
+   "REJECT": 442,
+   "NOT_APPLICABLE": 23
+  },
+  "HOM": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 18
+  },
+  "Helmert": {
+   "NOT_APPLICABLE": 9
+  },
+  "Krovak": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 12
+  },
+  "LAEA": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 46
+  },
+  "LCC": {
+   "REJECT": 6,
+   "NOT_APPLICABLE": 31
+  },
+  "Mercator": {
+   "REJECT": 4,
+   "NOT_APPLICABLE": 32,
+   "PASS": 4
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 32
+  },
+  "PolarStereo": {
+   "REJECT": 558,
+   "NOT_APPLICABLE": 8
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "NOT_APPLICABLE": 26
+  },
+  "TM": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 95
+  },
+  "UTM": {
+   "REJECT": 3240,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 12
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "REJECT": 30,
+   "NOT_APPLICABLE": 10,
+   "PASS": 7,
+   "OUT_OF_TOLERANCE": 2
+  },
+  "GeographicLib-C++": {
+   "REJECT": 4208,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "REJECT": 24,
+   "OUT_OF_TOLERANCE": 90,
+   "PASS": 10
+  },
+  "PROJ-gie": {
+   "NOT_APPLICABLE": 411
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 0,
+  "max_err_m": null
+ },
+ "rows_written": 5215,
+ "rows_non_pass": 5215
+}

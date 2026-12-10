@@ -1,0 +1,24 @@
+# environments and pinned third-party sources (regenerable)
+.venv/
+**/.venv/
+third_party/
+__pycache__/
+# build outputs and downloaded toolchains/caches
+oracle/glref
+harness/*/bin/
+harness/*/build/
+harness/*/vendor/
+harness/**/obj/
+harness/**/target/
+harness/**/node_modules/
+findings/repro/**/.modcache/
+findings/repro/**/.gocache/
+*.class
+*.o
+# fetched documents and grids: never commit (copyright / size)
+*.pdf
+*.tif
+*.tiff
+*.gsb
+*.gtx
+*.byn

@@ -1,0 +1,123 @@
+{
+ "impl": "boost-geometry-srs-1.91.0-proj4",
+ "info": {
+  "impl": "Boost.Geometry srs (Boost 1.91.0, header-only)",
+  "lineage": "proj4-port",
+  "config": "prefer=proj4"
+ },
+ "lineage": "proj4-port",
+ "seconds": 0.2,
+ "n": 5232,
+ "status": {
+  "PASS": 4388,
+  "REJECT": 2,
+  "OUT_OF_TOLERANCE": 128,
+  "ERROR": 246,
+  "NOT_APPLICABLE": 27,
+  "EXTENDED_RANGE_INFO": 440,
+  "WRONG_AXIS": 1
+ },
+ "by_family": {
+  "Albers": {
+   "PASS": 19
+  },
+  "Cassini": {
+   "PASS": 21,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "EqC": {
+   "OUT_OF_TOLERANCE": 112,
+   "PASS": 24
+  },
+  "Geocentric": {
+   "PASS": 222,
+   "ERROR": 225,
+   "NOT_APPLICABLE": 18
+  },
+  "HOM": {
+   "PASS": 19,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "Helmert": {
+   "ERROR": 4,
+   "NOT_APPLICABLE": 4,
+   "PASS": 1
+  },
+  "Krovak": {
+   "PASS": 12,
+   "ERROR": 1,
+   "WRONG_AXIS": 1
+  },
+  "LAEA": {
+   "PASS": 46,
+   "OUT_OF_TOLERANCE": 2
+  },
+  "LCC": {
+   "PASS": 35,
+   "REJECT": 2
+  },
+  "Mercator": {
+   "PASS": 29,
+   "OUT_OF_TOLERANCE": 9,
+   "ERROR": 2
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 30,
+   "ERROR": 4
+  },
+  "PolarStereo": {
+   "PASS": 566
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "PASS": 26
+  },
+  "TM": {
+   "PASS": 84,
+   "ERROR": 10,
+   "OUT_OF_TOLERANCE": 3
+  },
+  "UTM": {
+   "PASS": 3251,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 1
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 37,
+   "REJECT": 2,
+   "OUT_OF_TOLERANCE": 2,
+   "ERROR": 5,
+   "NOT_APPLICABLE": 3
+  },
+  "GeographicLib-C++": {
+   "ERROR": 220,
+   "PASS": 3988,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 34,
+   "OUT_OF_TOLERANCE": 90
+  },
+  "PROJ-gie": {
+   "PASS": 329,
+   "OUT_OF_TOLERANCE": 36,
+   "ERROR": 21,
+   "WRONG_AXIS": 1,
+   "NOT_APPLICABLE": 24
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 440,
+  "max_err_m": 7.450580596923828e-09
+ },
+ "rows_written": 844,
+ "rows_non_pass": 844
+}

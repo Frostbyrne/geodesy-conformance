@@ -1,0 +1,118 @@
+{
+ "impl": "go-wroge-wgs84-1.1.7",
+ "info": {
+  "config": "epsg",
+  "impl": "github.com/wroge/wgs84 v1.1.7",
+  "lineage": "independent",
+  "proj_version": null
+ },
+ "lineage": "independent",
+ "seconds": 0.2,
+ "n": 5232,
+ "status": {
+  "REJECT": 1124,
+  "NOT_APPLICABLE": 421,
+  "PASS": 465,
+  "OUT_OF_TOLERANCE": 1200,
+  "ERROR": 1582,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "NOT_APPLICABLE": 19
+  },
+  "Cassini": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 20
+  },
+  "EqC": {
+   "REJECT": 102,
+   "NOT_APPLICABLE": 34
+  },
+  "Geocentric": {
+   "REJECT": 442,
+   "NOT_APPLICABLE": 23
+  },
+  "HOM": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 18
+  },
+  "Helmert": {
+   "NOT_APPLICABLE": 9
+  },
+  "Krovak": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 12
+  },
+  "LAEA": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 46
+  },
+  "LCC": {
+   "REJECT": 6,
+   "NOT_APPLICABLE": 31
+  },
+  "Mercator": {
+   "REJECT": 8,
+   "NOT_APPLICABLE": 32
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 32
+  },
+  "PolarStereo": {
+   "REJECT": 558,
+   "NOT_APPLICABLE": 8
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "NOT_APPLICABLE": 26
+  },
+  "TM": {
+   "OUT_OF_TOLERANCE": 2,
+   "NOT_APPLICABLE": 95
+  },
+  "UTM": {
+   "ERROR": 1582,
+   "OUT_OF_TOLERANCE": 1198,
+   "PASS": 460,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 12
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "REJECT": 32,
+   "NOT_APPLICABLE": 10,
+   "PASS": 5,
+   "OUT_OF_TOLERANCE": 2
+  },
+  "GeographicLib-C++": {
+   "REJECT": 992,
+   "ERROR": 1578,
+   "OUT_OF_TOLERANCE": 1198,
+   "PASS": 440,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 20,
+   "ERROR": 4,
+   "REJECT": 100
+  },
+  "PROJ-gie": {
+   "NOT_APPLICABLE": 411
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 0,
+  "max_err_m": null
+ },
+ "rows_written": 4767,
+ "rows_non_pass": 4767
+}

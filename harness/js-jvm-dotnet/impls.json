@@ -1,0 +1,15 @@
+[
+  {"name": "proj4js-2.23.0", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-node.sh"],
+   "pinned": {"proj4 (npm)": "2.23.0", "node": "system (recorded by info)"}, "lineage": "proj4-port"},
+  {"name": "proj4j-1.5.0-epsg", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-java.sh", "proj4j", "epsg"],
+   "pinned": {"org.locationtech.proj4j:proj4j": "1.5.0", "proj4j-epsg": "1.5.0", "Temurin JDK": "21.0.13.1+2"}, "lineage": "proj4-port"},
+  {"name": "proj4j-1.5.0-proj4", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-java.sh", "proj4j", "proj4"],
+   "pinned": {"org.locationtech.proj4j:proj4j": "1.5.0", "proj4j-epsg": "1.5.0", "Temurin JDK": "21.0.13.1+2"}, "lineage": "proj4-port"},
+  {"name": "geotools-35.2-epsg", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-java.sh", "geotools"],
+   "pinned": {"org.geotools:gt-referencing": "35.2", "org.geotools:gt-epsg-hsql": "35.2", "Temurin JDK": "21.0.13.1+2"}, "lineage": "independent"},
+  {"name": "projnet-2.1.0-epsgwkt", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-dotnet.sh", "epsgwkt"],
+   "pinned": {"ProjNet (NuGet)": "2.1.0", ".NET SDK": "10.0.301", "WKT source": "defs/epsg_wkt1.json (projinfo, PROJ 9.8.1)"}, "lineage": "independent"},
+  {"name": "projnet-2.1.0-proj4wkt", "cmd": ["nice", "-n", "19", "harness/js-jvm-dotnet/run-dotnet.sh", "proj4wkt"],
+   "pinned": {"ProjNet (NuGet)": "2.1.0", ".NET SDK": "10.0.301", "WKT source": "defs/proj4_wkt1.json (projinfo, PROJ 9.8.1)"}, "lineage": "independent",
+   "note": "definitions converted proj4->WKT1 by PROJ projinfo; transform math is ProjNet's"}
+]

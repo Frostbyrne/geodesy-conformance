@@ -1,0 +1,100 @@
+{
+ "impl": "pyproj-3.8.0-pipeline",
+ "info": {
+  "impl": "pyproj 3.8.0 (PROJ 9.8.1)",
+  "lineage": "wraps-PROJ",
+  "proj_version": "9.8.1",
+  "config": "prefer=pipeline"
+ },
+ "lineage": "wraps-PROJ",
+ "seconds": 0.2,
+ "n": 5232,
+ "status": {
+  "PASS": 4764,
+  "OUT_OF_TOLERANCE": 26,
+  "REJECT": 2,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "PASS": 19
+  },
+  "Cassini": {
+   "PASS": 22
+  },
+  "EqC": {
+   "PASS": 136
+  },
+  "Geocentric": {
+   "PASS": 441,
+   "OUT_OF_TOLERANCE": 24
+  },
+  "HOM": {
+   "PASS": 20
+  },
+  "Helmert": {
+   "PASS": 9
+  },
+  "Krovak": {
+   "PASS": 14
+  },
+  "LAEA": {
+   "PASS": 48
+  },
+  "LCC": {
+   "PASS": 35,
+   "OUT_OF_TOLERANCE": 2
+  },
+  "Mercator": {
+   "PASS": 40
+  },
+  "Molodensky": {
+   "PASS": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 34
+  },
+  "PolarStereo": {
+   "PASS": 564,
+   "REJECT": 2
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "PASS": 26
+  },
+  "TM": {
+   "PASS": 97
+  },
+  "UTM": {
+   "PASS": 3252,
+   "EXTENDED_RANGE_INFO": 440
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 45,
+   "OUT_OF_TOLERANCE": 2,
+   "REJECT": 2
+  },
+  "GeographicLib-C++": {
+   "PASS": 4184,
+   "EXTENDED_RANGE_INFO": 440,
+   "OUT_OF_TOLERANCE": 24
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 124
+  },
+  "PROJ-gie": {
+   "PASS": 411
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 440,
+  "max_err_m": 8.381903171539307e-09
+ },
+ "rows_written": 468,
+ "rows_non_pass": 468
+}

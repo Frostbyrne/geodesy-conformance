@@ -1,0 +1,115 @@
+{
+ "impl": "pygeodesy-26.12.6",
+ "info": {
+  "impl": "PyGeodesy 26.12.6 (pure Python)",
+  "lineage": "independent",
+  "proj_version": null,
+  "config": "epsg-subset"
+ },
+ "lineage": "independent",
+ "seconds": 5.8,
+ "n": 5232,
+ "status": {
+  "REJECT": 798,
+  "NOT_APPLICABLE": 421,
+  "PASS": 2489,
+  "ERROR": 1084,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "NOT_APPLICABLE": 19
+  },
+  "Cassini": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 20
+  },
+  "EqC": {
+   "REJECT": 102,
+   "NOT_APPLICABLE": 34
+  },
+  "Geocentric": {
+   "REJECT": 442,
+   "NOT_APPLICABLE": 23
+  },
+  "HOM": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 18
+  },
+  "Helmert": {
+   "NOT_APPLICABLE": 9
+  },
+  "Krovak": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 12
+  },
+  "LAEA": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 46
+  },
+  "LCC": {
+   "REJECT": 6,
+   "NOT_APPLICABLE": 31
+  },
+  "Mercator": {
+   "REJECT": 8,
+   "NOT_APPLICABLE": 32
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 32
+  },
+  "PolarStereo": {
+   "PASS": 330,
+   "REJECT": 228,
+   "NOT_APPLICABLE": 8
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "NOT_APPLICABLE": 26
+  },
+  "TM": {
+   "REJECT": 2,
+   "NOT_APPLICABLE": 95
+  },
+  "UTM": {
+   "PASS": 2156,
+   "ERROR": 1084,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 12
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "REJECT": 34,
+   "NOT_APPLICABLE": 10,
+   "PASS": 5
+  },
+  "GeographicLib-C++": {
+   "REJECT": 664,
+   "PASS": 2468,
+   "ERROR": 1076,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 16,
+   "ERROR": 8,
+   "REJECT": 100
+  },
+  "PROJ-gie": {
+   "NOT_APPLICABLE": 411
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 440,
+  "max_err_m": 3.754281321679498e-09
+ },
+ "rows_written": 2743,
+ "rows_non_pass": 2743
+}

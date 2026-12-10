@@ -1,0 +1,8 @@
+[
+  {"name": "pyproj-3.8.0-epsg", "cmd": [".venv/bin/python", "-I", "harness/pyproj-selftest/harness.py", "--prefer", "epsg"],
+   "pinned": {"pyproj": "3.8.0", "PROJ": "9.8.1 (bundled in wheel)"}, "selftest": true},
+  {"name": "pyproj-3.8.0-proj4", "cmd": [".venv/bin/python", "-I", "harness/pyproj-selftest/harness.py", "--prefer", "proj4"],
+   "pinned": {"pyproj": "3.8.0", "PROJ": "9.8.1 (bundled in wheel)"}, "selftest": true},
+  {"name": "pyproj-3.8.0-pipeline", "cmd": [".venv/bin/python", "-I", "harness/pyproj-selftest/harness.py", "--prefer", "pipeline"],
+   "pinned": {"pyproj": "3.8.0", "PROJ": "9.8.1 (bundled in wheel)"}, "selftest": true}
+]

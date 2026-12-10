@@ -1,0 +1,106 @@
+{
+ "impl": "georust-proj-0.31.0-epsg",
+ "info": {
+  "config": "prefer=epsg",
+  "impl": "georust proj 0.31.0 / proj-sys 0.27.0 (PROJ 9.8.1)",
+  "lineage": "wraps-PROJ",
+  "proj_version": "9.8.1"
+ },
+ "lineage": "wraps-PROJ",
+ "seconds": 0.4,
+ "n": 5232,
+ "status": {
+  "PASS": 4309,
+  "OUT_OF_TOLERANCE": 2,
+  "ERROR": 454,
+  "NOT_APPLICABLE": 27,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "PASS": 19
+  },
+  "Cassini": {
+   "PASS": 22
+  },
+  "EqC": {
+   "PASS": 136
+  },
+  "Geocentric": {
+   "ERROR": 447,
+   "NOT_APPLICABLE": 18
+  },
+  "HOM": {
+   "PASS": 20
+  },
+  "Helmert": {
+   "ERROR": 5,
+   "NOT_APPLICABLE": 4
+  },
+  "Krovak": {
+   "PASS": 14
+  },
+  "LAEA": {
+   "PASS": 48
+  },
+  "LCC": {
+   "PASS": 35,
+   "OUT_OF_TOLERANCE": 2
+  },
+  "Mercator": {
+   "PASS": 40
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 34
+  },
+  "PolarStereo": {
+   "PASS": 564,
+   "ERROR": 2
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "PASS": 26
+  },
+  "TM": {
+   "PASS": 97
+  },
+  "UTM": {
+   "PASS": 3251,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 1
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 35,
+   "OUT_OF_TOLERANCE": 2,
+   "ERROR": 9,
+   "NOT_APPLICABLE": 3
+  },
+  "GeographicLib-C++": {
+   "ERROR": 440,
+   "PASS": 3768,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 124
+  },
+  "PROJ-gie": {
+   "PASS": 382,
+   "ERROR": 5,
+   "NOT_APPLICABLE": 24
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 440,
+  "max_err_m": 8.381903171539307e-09
+ },
+ "rows_written": 923,
+ "rows_non_pass": 923
+}

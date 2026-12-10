@@ -1,0 +1,20 @@
+[
+  {"name": "boost-geometry-srs-1.91.0-epsg", "cmd": ["harness/cpp/bin/gc-boost", "--prefer", "epsg"],
+   "pinned": {"Boost": "1.91.0 (header-only; system /usr/include, BOOST_VERSION 109100 checked by build.sh)"}, "lineage": "proj4-port",
+   "notes": "srs::transformation<> with srs::epsg(code) from Boost's built-in EPSG table; codes missing from the table fall back to the case's proj4 string (\"fallback\" field). No grid files attached; no pipeline support."},
+  {"name": "boost-geometry-srs-1.91.0-proj4", "cmd": ["harness/cpp/bin/gc-boost", "--prefer", "proj4"],
+   "pinned": {"Boost": "1.91.0 (header-only; system /usr/include, BOOST_VERSION 109100 checked by build.sh)"}, "lineage": "proj4-port",
+   "notes": "srs::transformation<> with srs::proj4(string). No grid files attached; no pipeline support."},
+  {"name": "proj-capi-9.8.1-epsg", "cmd": ["harness/cpp/bin/gc-proj", "--prefer", "epsg"],
+   "pinned": {"PROJ": "9.8.1 (system /usr/lib/libproj.so.25)"}, "lineage": "PROJ",
+   "notes": "proj_create_crs_to_crs_from_pj + proj_normalize_for_visualization; 2D geographic CRSs promoted to 3D (proj_crs_promote_to_3D) when points carry heights; explicit pipeline used as last resort"},
+  {"name": "proj-capi-9.8.1-proj4", "cmd": ["harness/cpp/bin/gc-proj", "--prefer", "proj4"],
+   "pinned": {"PROJ": "9.8.1 (system /usr/lib/libproj.so.25)"}, "lineage": "PROJ",
+   "notes": "as -epsg but proj4 strings first (\"+type=crs\" appended); explicit pipeline used as last resort"},
+  {"name": "gdal-ogrct-3.13.2-epsg", "cmd": ["harness/cpp/bin/gc-gdal", "--prefer", "epsg"],
+   "pinned": {"GDAL": "3.13.2 (system libgdal)", "PROJ": "9.8.1 (system)"}, "lineage": "wraps-PROJ",
+   "notes": "OGRSpatialReference (OAMS_TRADITIONAL_GIS_ORDER) + OGRCreateCoordinateTransformation; PromoteTo3D for 2D geographic CRSs when points carry heights; explicit pipeline via SetCoordinateOperation as last resort"},
+  {"name": "gdal-ogrct-3.13.2-proj4", "cmd": ["harness/cpp/bin/gc-gdal", "--prefer", "proj4"],
+   "pinned": {"GDAL": "3.13.2 (system libgdal)", "PROJ": "9.8.1 (system)"}, "lineage": "wraps-PROJ",
+   "notes": "as -epsg but proj4 strings first (importFromProj4)"}
+]

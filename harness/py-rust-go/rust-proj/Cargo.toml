@@ -1,0 +1,12 @@
+[package]
+name = "gc-georust-proj"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+# proj 0.31.0 / proj-sys 0.27.0 is the newest pair whose minimum PROJ (9.6.2) is satisfied by the
+# system PROJ 9.8.1 (proj 0.32 / proj-sys 0.28 require PROJ >= 9.9.0 or the bundled source build).
+proj = { version = "=0.31.0", default-features = false }
+proj-sys = "=0.27.0"
+serde_json = "1"

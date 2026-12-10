@@ -1,0 +1,16 @@
+{
+ "_comment": "Self-test (PROJ 9.8.1 via pyproj 3.8.0) non-PASS results on G7-2 cases, each investigated. gie cases: 411/411 PASS in all three configurations.",
+ "g72/lcc2sp-belgium/belge72/fwd": {"status": "OUT_OF_TOLERANCE (745.5 m)", "where": "epsg form (EPSG:4313->EPSG:31300)",
+   "verdict": "PROJ limitation, not an extraction error",
+   "evidence": "Independent re-implementation of the G7-2 3.1.1.4 formulas reproduces the printed E=251763.20 N=153034.13 to 2 mm with the 29.2985\" term and 252508.51/153048.64 without it; PROJ 9.8.1 returns the latter. PROJ src/iso19111/operation/parammappings.cpp (tag 9.8.1) maps method 9803 to plain 'lcc' with the comment 'FIXME: ... the formula of LCC 2SP Belgium in the EPSG 7.2 guidance is difference from the regular LCC 2SP'. EPSG:31370 (regular 2SP re-parameterisation) gives 251763.205/153034.176 (agrees within its own parameter rounding)."},
+ "g72/lcc2sp-belgium/belge72/inv": {"status": "OUT_OF_TOLERANCE (745.5 m)", "verdict": "same as fwd"},
+ "g72/stere-c/petrels/fwd": {"status": "REJECT", "where": "epsg form (EPSG:4636->EPSG:2985)",
+   "verdict": "PROJ does not implement Polar Stereographic (variant C) (projinfo: 'Unsupported conversion method: Polar Stereographic (variant C)'); the derived proj4 form passes."},
+ "g72/stere-c/petrels/inv": {"status": "REJECT", "verdict": "same as fwd"},
+ "g72/helmert-pv/wgs72/fwd": {"status": "REJECT", "where": "proj4 form (+proj=geocent ... +towgs84 -> +proj=geocent +datum=WGS84)",
+   "verdict": "PROJ 9.8.1 cannot build a CRS-to-CRS operation between two geocentric proj-string CRSs with +towgs84 ('Invalid nature of source and/or targetCRS for Geographic/Geocentric conversion'; cs2cs prints '* * inf'). The pipeline form passes (0.01 m). Flagged as a PROJ proj-string limitation, worth a minimal repro before reporting."},
+ "g72/helmert-pv/wgs72/inv": {"status": "REJECT", "verdict": "same as fwd"},
+ "g72/geocentric-translation/northsea/fwd": {"status": "REJECT", "verdict": "same mechanism as helmert-pv proj4 form; pipeline form passes"},
+ "g72/geocentric-translation/northsea/inv": {"status": "REJECT", "verdict": "same as fwd"},
+ "gl/geocentric/*/h1e+06/inv": {"status": "OUT_OF_TOLERANCE (4.5-9.3 mm, 24 cases)", "verdict": "Not a G7-2/gie case. PROJ's geocentric->geographic inverse at h = 1000 km is off by up to 5.8 mm horizontally and 6.7 mm in height vs GeographicLib Geocentric (round-trip of exact forward values); all h <= 10 km cases pass at 1 mm. Real behaviour, kept normative."}
+}

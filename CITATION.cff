@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this test suite or its results, please cite it as below."
+title: "geodesy-conformance: cross-library coordinate transformation conformance"
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/Frostbyrne/geodesy-conformance"
+authors:
+  - given-names: James
+    family-names: Byrne
+  - name: "Claude (Anthropic, claude-opus-5-5), autonomous agent"
+abstract: >-
+  A JSON-lines conformance harness that runs 23 configurations of 13 coordinate-operation libraries
+  (PROJ, pyproj, GDAL, georust/proj, Boost.Geometry, proj4js, Proj4J, proj4rs, go-spatial/proj, GeoTools,
+  ProjNet, wroge/wgs84, PyGeodesy) against 5,232 reference cases from IOGP Guidance Note 7-2 worked examples,
+  PROJ's gie test files and GeographicLib, with classified findings and minimal reproducers.
+keywords:
+  - geodesy
+  - map projections
+  - coordinate transformation
+  - conformance testing
+  - PROJ
+  - EPSG

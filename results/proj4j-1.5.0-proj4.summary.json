@@ -1,0 +1,124 @@
+{
+ "impl": "proj4j-1.5.0-proj4",
+ "info": {
+  "impl": "Proj4J 1.5.0 (org.locationtech.proj4j, proj4j-epsg 1.5.0; Temurin 21.0.13.1)",
+  "lineage": "proj4-port",
+  "config": "prefer=proj4"
+ },
+ "lineage": "proj4-port",
+ "seconds": 0.6,
+ "n": 5232,
+ "status": {
+  "PASS": 4353,
+  "OUT_OF_TOLERANCE": 39,
+  "NOT_APPLICABLE": 27,
+  "EXTENDED_RANGE_INFO": 440,
+  "REJECT": 365,
+  "ERROR": 8
+ },
+ "by_family": {
+  "Albers": {
+   "PASS": 15,
+   "OUT_OF_TOLERANCE": 2,
+   "ERROR": 2
+  },
+  "Cassini": {
+   "PASS": 20,
+   "REJECT": 1,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "EqC": {
+   "PASS": 128,
+   "OUT_OF_TOLERANCE": 8
+  },
+  "Geocentric": {
+   "PASS": 447,
+   "NOT_APPLICABLE": 18
+  },
+  "HOM": {
+   "PASS": 10,
+   "REJECT": 8,
+   "OUT_OF_TOLERANCE": 1,
+   "ERROR": 1
+  },
+  "Helmert": {
+   "PASS": 5,
+   "NOT_APPLICABLE": 4
+  },
+  "Krovak": {
+   "PASS": 9,
+   "ERROR": 1,
+   "OUT_OF_TOLERANCE": 4
+  },
+  "LAEA": {
+   "PASS": 47,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "LCC": {
+   "PASS": 28,
+   "OUT_OF_TOLERANCE": 9
+  },
+  "Mercator": {
+   "PASS": 30,
+   "OUT_OF_TOLERANCE": 8,
+   "REJECT": 2
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 30,
+   "ERROR": 4
+  },
+  "PolarStereo": {
+   "PASS": 230,
+   "REJECT": 336
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "PASS": 22,
+   "OUT_OF_TOLERANCE": 4
+  },
+  "TM": {
+   "PASS": 78,
+   "OUT_OF_TOLERANCE": 1,
+   "REJECT": 18
+  },
+  "UTM": {
+   "PASS": 3251,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 1
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 44,
+   "OUT_OF_TOLERANCE": 2,
+   "NOT_APPLICABLE": 3
+  },
+  "GeographicLib-C++": {
+   "PASS": 3880,
+   "EXTENDED_RANGE_INFO": 440,
+   "REJECT": 328
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 124
+  },
+  "PROJ-gie": {
+   "PASS": 305,
+   "OUT_OF_TOLERANCE": 37,
+   "ERROR": 8,
+   "REJECT": 37,
+   "NOT_APPLICABLE": 24
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 440,
+  "max_err_m": 7.450580596923828e-09
+ },
+ "rows_written": 879,
+ "rows_non_pass": 879
+}

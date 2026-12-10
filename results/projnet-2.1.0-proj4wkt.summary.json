@@ -1,0 +1,126 @@
+{
+ "impl": "projnet-2.1.0-proj4wkt",
+ "info": {
+  "impl": "ProjNet 2.1.0+08a1a8668ec6bef0b1080632eec67a46849ad110 (.NET 10.0.9)",
+  "lineage": "independent",
+  "config": "proj4wkt: proj4 -> WKT1 via projinfo 9.8.1, EPSG v12.029 (proj4_wkt1.json)"
+ },
+ "lineage": "independent",
+ "seconds": 0.3,
+ "n": 5232,
+ "status": {
+  "PASS": 4055,
+  "REJECT": 511,
+  "NOT_APPLICABLE": 39,
+  "OUT_OF_TOLERANCE": 173,
+  "EXTENDED_RANGE_INFO": 440,
+  "ERROR": 14
+ },
+ "by_family": {
+  "Albers": {
+   "PASS": 11,
+   "ERROR": 8
+  },
+  "Cassini": {
+   "PASS": 20,
+   "NOT_APPLICABLE": 1,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "EqC": {
+   "REJECT": 136
+  },
+  "Geocentric": {
+   "PASS": 351,
+   "OUT_OF_TOLERANCE": 96,
+   "NOT_APPLICABLE": 18
+  },
+  "HOM": {
+   "PASS": 3,
+   "REJECT": 17
+  },
+  "Helmert": {
+   "PASS": 4,
+   "NOT_APPLICABLE": 4,
+   "OUT_OF_TOLERANCE": 1
+  },
+  "Krovak": {
+   "PASS": 2,
+   "OUT_OF_TOLERANCE": 12
+  },
+  "LAEA": {
+   "PASS": 34,
+   "OUT_OF_TOLERANCE": 14
+  },
+  "LCC": {
+   "PASS": 25,
+   "REJECT": 2,
+   "NOT_APPLICABLE": 10
+  },
+  "Mercator": {
+   "PASS": 29,
+   "OUT_OF_TOLERANCE": 8,
+   "ERROR": 2,
+   "NOT_APPLICABLE": 1
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 30,
+   "ERROR": 4
+  },
+  "PolarStereo": {
+   "PASS": 230,
+   "REJECT": 336
+  },
+  "PseudoMercator": {
+   "OUT_OF_TOLERANCE": 3
+  },
+  "Stereographic": {
+   "REJECT": 20,
+   "PASS": 6
+  },
+  "TM": {
+   "PASS": 63,
+   "OUT_OF_TOLERANCE": 34
+  },
+  "UTM": {
+   "PASS": 3247,
+   "EXTENDED_RANGE_INFO": 440,
+   "OUT_OF_TOLERANCE": 4,
+   "NOT_APPLICABLE": 1
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 32,
+   "REJECT": 4,
+   "NOT_APPLICABLE": 5,
+   "OUT_OF_TOLERANCE": 8
+  },
+  "GeographicLib-C++": {
+   "PASS": 3784,
+   "EXTENDED_RANGE_INFO": 440,
+   "REJECT": 328,
+   "OUT_OF_TOLERANCE": 96
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 24,
+   "REJECT": 100
+  },
+  "PROJ-gie": {
+   "PASS": 215,
+   "ERROR": 14,
+   "NOT_APPLICABLE": 34,
+   "OUT_OF_TOLERANCE": 69,
+   "REJECT": 79
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 68,
+  "max_err_m": 29622.727445303757
+ },
+ "rows_written": 1177,
+ "rows_non_pass": 1177
+}

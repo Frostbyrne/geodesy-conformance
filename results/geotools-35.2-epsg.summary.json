@@ -1,0 +1,113 @@
+{
+ "impl": "geotools-35.2-epsg",
+ "info": {
+  "impl": "GeoTools 35.2 (gt-referencing + gt-epsg-hsql, EPSG dataset 11.031; Temurin 21.0.13.1)",
+  "lineage": "independent",
+  "config": "epsg; longitudeFirst=true; lenient=false"
+ },
+ "lineage": "independent",
+ "seconds": 1.6,
+ "n": 5232,
+ "status": {
+  "PASS": 3835,
+  "NOT_APPLICABLE": 421,
+  "OUT_OF_TOLERANCE": 92,
+  "REJECT": 444,
+  "EXTENDED_RANGE_INFO": 440
+ },
+ "by_family": {
+  "Albers": {
+   "NOT_APPLICABLE": 19
+  },
+  "Cassini": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 20
+  },
+  "EqC": {
+   "OUT_OF_TOLERANCE": 92,
+   "PASS": 10,
+   "NOT_APPLICABLE": 34
+  },
+  "Geocentric": {
+   "REJECT": 442,
+   "NOT_APPLICABLE": 23
+  },
+  "HOM": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 18
+  },
+  "Helmert": {
+   "NOT_APPLICABLE": 9
+  },
+  "Krovak": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 12
+  },
+  "LAEA": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 46
+  },
+  "LCC": {
+   "PASS": 6,
+   "NOT_APPLICABLE": 31
+  },
+  "Mercator": {
+   "PASS": 8,
+   "NOT_APPLICABLE": 32
+  },
+  "Molodensky": {
+   "NOT_APPLICABLE": 4
+  },
+  "ObliqueStereo": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 32
+  },
+  "PolarStereo": {
+   "PASS": 556,
+   "REJECT": 2,
+   "NOT_APPLICABLE": 8
+  },
+  "PseudoMercator": {
+   "PASS": 3
+  },
+  "Stereographic": {
+   "NOT_APPLICABLE": 26
+  },
+  "TM": {
+   "PASS": 2,
+   "NOT_APPLICABLE": 95
+  },
+  "UTM": {
+   "PASS": 3240,
+   "EXTENDED_RANGE_INFO": 440,
+   "NOT_APPLICABLE": 12
+  }
+ },
+ "by_source": {
+  "G7-2": {
+   "PASS": 33,
+   "NOT_APPLICABLE": 10,
+   "OUT_OF_TOLERANCE": 2,
+   "REJECT": 4
+  },
+  "GeographicLib-C++": {
+   "REJECT": 440,
+   "PASS": 3768,
+   "EXTENDED_RANGE_INFO": 440
+  },
+  "GeographicLib-geodesic": {
+   "PASS": 34,
+   "OUT_OF_TOLERANCE": 90
+  },
+  "PROJ-gie": {
+   "NOT_APPLICABLE": 411
+  }
+ },
+ "extended_range": {
+  "n": 440,
+  "within_tol": 68,
+  "max_err_m": 29623.612317724543
+ },
+ "rows_written": 1397,
+ "rows_non_pass": 1397
+}
