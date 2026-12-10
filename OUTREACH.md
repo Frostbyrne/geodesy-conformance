@@ -1,7 +1,7 @@
-# Outreach plan (nothing has been filed or posted)
+# Outreach
 
-Status 2026-12-10: all drafts below are **unposted**. Each was written by an AI agent (Claude) and must be
-reviewed by a human before anything is posted. Every post must begin with the disclosure line shown.
+Status 2026-12-10: six findings are **filed** upstream with an AI disclosure (B1, B4, B5, B6, B8, B9; see the Log at the end).
+B7 could not be posted (wroge/wgs84 is archived). B2 and B3 (PROJ) remain drafts for a human to write and post, per PROJ's AI tool policy.
 
 ## AI-contribution policy check
 

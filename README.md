@@ -2,7 +2,7 @@
 
 **Results:** [`results/SUMMARY.md`](results/SUMMARY.md) (23 configurations of 13 libraries) ·
 **Findings:** [`findings/CLASSIFICATION.md`](findings/CLASSIFICATION.md), per-library notes in `findings/`, reproducers in
-`findings/repro/` · **Write-up:** [`docs/index.md`](docs/index.md) · **Outreach (unposted drafts):** [`OUTREACH.md`](OUTREACH.md)
+`findings/repro/` · **Write-up:** [`docs/index.md`](docs/index.md) · **Outreach (6 filed, 2 human-only drafts):** [`OUTREACH.md`](OUTREACH.md)
 
 A conformance lab for coordinate-operation libraries. It runs each library through a
 JSON-lines harness against reference cases from three sources:
