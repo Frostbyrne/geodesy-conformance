@@ -155,3 +155,4 @@ Script: `findings/repro/pygeodesy_toUtm8_strict_false.py`.
 | 2026-12-10 | B7 wroge/wgs84 | not posted: repository archived (read-only); successor covered by wroge/crs#2 |
 | 2026-12-10 | B2, B3 PROJ | not filed: PROJ AI tool policy bans agents acting without human approval; drafts above for a human |
 | 2026-12-10 | mrJean1/PyGeodesy#88: maintainer will fix in the next release (toUtm8 strict=False uses the hemisphere band letter instead of UTMError) | fix planned |
+| 2026-12-10 | mrJean1/PyGeodesy#88 | Maintainer acknowledged: the next release makes toUtm8(..., strict=False) use the hemisphere as band letter instead of raising UTMError. No reply needed; verify after release. |
